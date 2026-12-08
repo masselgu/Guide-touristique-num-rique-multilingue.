@@ -1,0 +1,43 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules/
+
+# Next.js and build output
+/.next/
+/out/
+/build/
+/dist/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Deployment
+.vercel/
+
+# Testing and coverage
+/coverage/
+/test-results/
+/playwright-report/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Caches
+.cache/
+*.cache
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

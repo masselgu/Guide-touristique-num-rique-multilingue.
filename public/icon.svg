@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
+  <path
+    d="M20 80C20 41.34 51.34 10 90 10C128.66 10 160 41.34 160 80V146C160 159.255 149.255 170 136 170H44C30.745 170 20 159.255 20 146V80Z"
+    fill="#192670"
+  />
+  <path
+    d="M28 80C28 45.758 55.758 18 90 18C124.242 18 152 45.758 152 80V146C152 154.837 144.837 162 136 162H44C35.163 162 28 154.837 28 146V80Z"
+    stroke="#e2a92f"
+    stroke-opacity="0.85"
+    stroke-width="6"
+  />
+  <!-- Arabic Meem (م) matching the header brand-mark -->
+  <path
+    d="M65 134V94H117V72C117 61 108 55 98 55C88 55 82 62 82 72V94"
+    stroke="#f2c45a"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
